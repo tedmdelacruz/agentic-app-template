@@ -1,0 +1,14 @@
+backend/.env
+frontend/.env
+__pycache__/
+*.py[cod]
+*.pyo
+.mypy_cache/
+.ruff_cache/
+node_modules/
+dist/
+*.egg-info/
+.venv/
+.env.local
+.DS_Store
+.claude/settings.local.json
